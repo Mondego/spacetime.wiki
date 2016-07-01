@@ -4,6 +4,8 @@ P.S.: For sanity, use this webpage to generate tables [http://www.tablesgenerato
 
 ## Registration (/updated)
 
+Registrations takes a single argument: _sim_typemap_, which is a dictionary with the following arguments:
+
 | Argument         | Example               | Required | Description                                                             |
 |------------------|-----------------------|----------|-------------------------------------------------------------------------|
 | getting        | ['Car', 'Pedestrian'] | No       | List of pcc types (as string) that the simulation is a getter for       |
