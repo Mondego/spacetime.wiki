@@ -30,7 +30,7 @@ Push takes a single dictionary called _update_dict_ that has 3 arguments: _new_,
 
 | Argument                                                                                       | Example                                          | Required | Description                                                                  |
 |------------------------------------------------------------------------------------------------|--------------------------------------------------|----------|------------------------------------------------------------------------------|
-| type : { 'new' : { obj_id : objjson }, 'mod' : { obj_id : updatejson }, 'deleted' : [ ids ]  } | Car : { 'new' : {}, 'mod' : {}, 'deleted' : [] } | Yes      | Lists all objects that were modified by this simulation on the current tick. |
+| type : { 'new' : { obj_id : objjson }, 'mod' : { obj_id : updatejson }, 'deleted' : [ ids ]  } | Car : { 'new' : {}, 'mod' : {}, 'deleted' : [] } | Yes      | Lists all objects that were created, modified, and deleted by this simulation on the current tick. |
 
 **type:** Type of a pcc object as a string.
 
