@@ -38,7 +38,7 @@ Push takes a single dictionary called _update_dict_ that has 3 arguments: _new_,
 
 **objjson:** Encoded object as JSON: key-value pair of dimension and values.
 
-**updatejson:** Encoded object updates as JSON. Example: 'mod' : { '1' : { 'Position' : '<0,0,0>' } }
+**updatejson:** Encoded object updates as JSON. Example: 'mod' : { '1' : { 'Name' : 'YellowCar' } }
 
 **ids:** List of primary keys of tracked spacetime pcc objects. Example: 'deleted' : [ '1', '2']
 
