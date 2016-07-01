@@ -16,6 +16,10 @@ Registrations takes a single argument: _sim_typemap_, which is a dictionary with
 | setting        | ['Car', 'Pedestrian'] | No       | List of pcc types (as string) that the simulation is a setter for       |
 | tracking       | ['Car', 'Pedestrian'] | No       | List of pcc types (as string) that the simulation is a tracker for      |
 
+Example (Nodesim): {'sim_typemap': {'deleting': ['RouteRequest', 'Route'], 'gettingsetting': ['RouteRequest', 'Route'], 'tracking': ['Waypoint', 'BusinessNode', 'ResidentialNode', 'Route'], 'producing': ['RouteRequest']} }
+
+
+
 ## Push
 
 ## Pull
