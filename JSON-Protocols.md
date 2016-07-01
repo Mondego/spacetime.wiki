@@ -24,7 +24,7 @@ Registrations takes a single argument: _sim_typemap_, which is a dictionary with
 
 ## Push (POST /updated)
 
-Push takes a single dictionary called _update_dict_, with the following arguments:
+Push takes a single dictionary called _update_dict_ that has 3 arguments: _new_, _mod_, and _deleted_. _new_ is a dictionary of object ids to encoded JSON object. _mod_ is a dictionary of object ids to encoded JSON updates (dimension string as keys). _deleted_ is a list of object ids that were deleted.
 
 ### update_dict arguments
 
