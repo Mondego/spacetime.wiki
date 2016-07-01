@@ -16,10 +16,27 @@ Registrations takes a single argument: _sim_typemap_, which is a dictionary with
 | setting        | ['Car', 'Pedestrian'] | No       | List of pcc types (as string) that the simulation is a setter for       |
 | tracking       | ['Car', 'Pedestrian'] | No       | List of pcc types (as string) that the simulation is a tracker for      |
 
-Example (Nodesim): {'sim_typemap': {'deleting': ['RouteRequest', 'Route'], 'gettingsetting': ['RouteRequest', 'Route'], 'tracking': ['Waypoint', 'BusinessNode', 'ResidentialNode', 'Route'], 'producing': ['RouteRequest']} }
+**Example (Nodesim):** 
+`
+{'sim_typemap': 
+{'deleting': ['RouteRequest', 'Route'], 'gettingsetting': ['RouteRequest', 'Route'], 'tracking': ['Waypoint', BusinessNode', 'ResidentialNode', 'Route'], 'producing': ['RouteRequest']} }
+`
 
+## Push (/updated)
 
+Push takes a single dictionary called _update_dict_, with the following arguments:
 
-## Push
+### update_dict arguments
+
+| Argument                                                                                       | Example                                          | Required | Description                                                                  |
+|------------------------------------------------------------------------------------------------|--------------------------------------------------|----------|------------------------------------------------------------------------------|
+| type : { 'new' : { obj_id : objjson }, 'mod' : { obj_id : updatejson }, 'deleted' : [ ids ]  } | Car : { 'new' : {}, 'mod' : {}, 'deleted' : [] } | Yes      | Lists all objects that were modified by this simulation on the current tick. |
+
+**type:** Type of a pcc object as a string.
+**obj_id:** Primary key of a tracked spacetime pcc object.
+**objjson:** Encoded object as JSON: key-value pair of dimension and values.
+**updatejson:** Encoded object updates as JSON. Example: 'mod' : { '1' : { 'Position' : '<0,0,0>' } }
+**ids:** List of primary keys of tracked spacetime pcc objects. Example: 'deleted' : [ '1', '2']
+
 
 ## Pull
