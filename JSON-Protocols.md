@@ -1,4 +1,4 @@
-Spacetime communicates with the Store through a RESTful API. Here are the protocols for each service. 
+Spacetime communicates with the Store through a RESTful API. This page describes the protocols for each service.
 
 P.S.: For sanity, use this webpage to generate tables [http://www.tablesgenerator.com/markdown_tables](http://www.tablesgenerator.com/markdown_tables#)
 
