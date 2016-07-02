@@ -44,3 +44,13 @@ Push takes a single dictionary called _update_dict_ that has 3 arguments: _new_,
 
 
 ## Pull (GET /updated)
+
+Pull takes a dictionary with one argument: _get_types_. In turn, _get_types_ has two arguments:
+
+| Argument      | Example               | Required | Description                                                      |
+|---------------|-----------------------|----------|------------------------------------------------------------------|
+| types_tracked | ['Car', 'Pedestrian'] | Yes      | Types the simulation is a tracker for (i.e. new and deleted)     |
+| types_updated | ['Car', 'Pedestrian'] | Yes      | Types the simulation is a getter/gettersetter for (i.e. updates) |
+
+
+**Example:** { 'get_types' : { 'types_tracked' : ['Car'], 'types_updated' : ['Pedestrian'] } } }
